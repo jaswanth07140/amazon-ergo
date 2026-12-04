@@ -1,0 +1,59 @@
+{
+  "access_routes": [
+    {
+      "free": false,
+      "note": "Paid per token; AWS signup asks for a card",
+      "route": "Amazon Bedrock"
+    },
+    {
+      "free": false,
+      "note": "Paid per token",
+      "route": "OpenRouter"
+    },
+    {
+      "free": false,
+      "note": "Forwards to Bedrock; paid",
+      "route": "Hugging Face Inference Providers"
+    },
+    {
+      "free": false,
+      "note": "Not listed",
+      "route": "GitHub Models"
+    }
+  ],
+  "architecture": {
+    "active_params": "55B",
+    "context_tokens": 1000000,
+    "total_params": "1.1T",
+    "type": "MoE"
+  },
+  "benchmarks_vendor_reported": {
+    "deepswe_pct": 74.2,
+    "frontierswe_v2_pct": 31.5,
+    "terminal_bench_4_0_pct": 46.2
+  },
+  "gguf_available": true,
+  "gguf_note": "Community GGUF builds found 2026-12-04: ggml-org/Ergo-GGUF (MXFP4, 622 GB) and antirez/ergo-gguf (IQ2_XXS/Q2_K, 368 GB). llama.cpp path technically open; smallest build still exceeds Vision's hardware.",
+  "gguf_smallest_gb": 368,
+  "license": "Amazon Ergo Open-Weights License",
+  "maker": "Amazon FMR",
+  "model": "Amazon Ergo",
+  "released": "2026-12-01",
+  "vision_status": {
+    "adopted_as_engine": false,
+    "adopted_as_teacher": false,
+    "blockers": [
+      "Smallest published build is a 368 GB GGUF (official MXFP4 is 626 GB) - exceeds Vision's hardware; no free hosted route",
+      "Every live access route is paid or card-gated",
+      "License reportedly restricts reconstructing training data; re-check terms before any teacher use"
+    ],
+    "role": "benchmark north-star",
+    "verified_on": "2026-12-04",
+    "watch_active": true
+  },
+  "weights_gb": {
+    "bf16": 2220,
+    "mxfp4": 626,
+    "mxfp8": 1170
+  }
+}
