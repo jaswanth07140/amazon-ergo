@@ -33,8 +33,8 @@
     "terminal_bench_4_0_pct": 46.2
   },
   "gguf_available": true,
-  "gguf_note": "Community GGUF builds found 2026-12-04: ggml-org/Ergo-GGUF (MXFP4, 622 GB) and antirez/ergo-gguf (IQ2_XXS/Q2_K, 368 GB). llama.cpp path technically open; smallest build still exceeds Vision's hardware.",
-  "gguf_smallest_gb": 368,
+  "gguf_note": "Community GGUF builds: ggml-org/Ergo-GGUF (MXFP4, 622 GB), antirez/ergo-gguf (IQ2_XXS/Q2_K, 368 GB), and Firworks/Ergo-IQ2_S-GGUF (IQ2_S, ~361 GB in 9 files \u2014 the smallest real download as of 2026-12-05, still far beyond Vision's hardware). Atlas3D's 'cleave' is a slicing script, not a download (50% expert cut = ~338 GB from the 626 GB source, degraded prose); nota-ai's Global-Pruned-15 is a datacenter serving optimisation, not a smaller download.",
+  "gguf_smallest_gb": 361,
   "license": "Amazon Ergo Open-Weights License",
   "maker": "Amazon FMR",
   "model": "Amazon Ergo",
@@ -43,12 +43,12 @@
     "adopted_as_engine": false,
     "adopted_as_teacher": false,
     "blockers": [
-      "Smallest published build is a 368 GB GGUF (official MXFP4 is 626 GB) - exceeds Vision's hardware; no free hosted route",
+      "Smallest published build is a ~361 GB GGUF (official MXFP4 is 626 GB) - exceeds Vision's hardware; no free hosted route",
       "Every live access route is paid or card-gated",
       "License reportedly restricts reconstructing training data; re-check terms before any teacher use"
     ],
     "role": "benchmark north-star",
-    "verified_on": "2026-12-04",
+    "verified_on": "2026-12-05",
     "watch_active": true
   },
   "weights_gb": {

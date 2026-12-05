@@ -17,7 +17,7 @@ measurement, and the watch for a route that could change its status, lives.
 | Context | 1M tokens |
 | License | Amazon Ergo Open-Weights License |
 | Weights (smallest first) | MXFP4 — 626 GB · MXFP8 — 1.17 TB · BF16 — 2.22 TB |
-| Formats | GGUF builds exist (found by the watch, 2026-12-04): the official ggml-org MXFP4 conversion at 622 GB, and community ultra-low quants — the smallest, an IQ2 build, is 368 GB. The llama.cpp path is technically open; the sizes are not. |
+| Formats | GGUF builds exist (found by the watch, 2026-12-04): the official ggml-org MXFP4 conversion at 622 GB, and community ultra-low quants — the smallest, an IQ2_S build by Firworks, is ~361 GB. The llama.cpp path is technically open; the sizes are not. |
 
 ## Vendor-reported benchmarks
 
@@ -36,7 +36,7 @@ Machine-readable copy: [`benchmarks.json`](benchmarks.json).
 Two hard blockers, both verified 2026-12-04:
 
 1. **Size.** The smallest weights are 626 GB in Amazon's own formats, and the
-   smallest GGUF anyone has published is 368 GB — larger than the entire disk
+   smallest GGUF anyone has published is ~361 GB — larger than the entire disk
    of the Chromebook-class machine Vision would serve from, and far beyond the
    hosted engine's ~1 GB. GGUF existing is progress; it is not yet a fit.
 2. **Access.** Every live route is paid or card-gated: Amazon Bedrock (paid per
@@ -53,7 +53,7 @@ from the model. Any future teacher use must re-check the license terms first.
 reopen the adoption question:
 
 - a **GGUF** build or llama.cpp support — *partially satisfied 2026-12-04:
-  GGUF builds exist, smallest 368 GB; still watching for one that fits,*
+  GGUF builds exist, smallest ~361 GB; still watching for one that fits,*
 - a **smaller variant** (distilled / pruned / lower-precision) that fits
   Chromebook-class hardware,
 - a **free access route** (free inference tier, GitHub Models, or similar).
